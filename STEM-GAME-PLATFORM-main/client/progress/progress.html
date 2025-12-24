@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Progress Tracker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/progress.css">
+</head>
+<body>
+
+  <!-- Left side: Student List -->
+  <div class="sidebar">
+    <h2>Class 12 - Students</h2>
+    <ul class="student-list" id="studentList">
+      <!-- JS will populate students -->
+    </ul>
+  </div>
+
+  <!-- Right side: Student Details -->
+ <div class="details" id="studentDetails">
+  <button id="assignBtn"><i class="fa fa-tasks"></i> Assign</button>
+  <div class="details-content">
+    <h2>Select a student</h2>
+    <p>Click on a student name from the left to view progress details.</p>
+  </div>
+</div>
+
+
+
+  <!-- Assignment Modal -->
+  <div id="assignModal">
+    <div class="modal-content">
+      <h3>Assign Task</h3>
+      <label>Subject:</label>
+      <select id="subjectSelect">
+        <option value="">-- Select --</option>
+        <option value="Biology">Biology</option>
+      </select>
+
+      <label>Topic:</label>
+      <select id="topicSelect">
+        <option value="">-- Select --</option>
+        <option value="Mitochondria">Mitochondria</option>
+      </select>
+
+      <label>Assign to:</label>
+      <select id="assignType">
+        <option value="all">All Students</option>
+        <option value="single">Single Student</option>
+      </select>
+
+      <div id="singleStudentDiv" style="display:none;">
+        <label>Choose student:</label>
+        <input type="text" id="studentNameInput" placeholder="Enter username">
+      </div>
+
+      <button id="confirmAssign">Confirm</button>
+      <button id="closeModal">Cancel</button>
+    </div>
+  </div>
+  <script src="../js/progress.js" defer></script>
+</body>
+</html>

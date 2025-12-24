@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+body{
+    background-color:#f0f0f0;
+}
+.header{
+    background-color:#fff;
+    border:1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:black;
+    text-align:center;
+    padding: 10px 0;
+    width: 100%;
+}
+.logo-text{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.logo-text-p{
+    display: flex;
+    flex-direction: column;
+    color:rgb(176, 2, 224);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.gradient-text {
+      font-weight: bold;
+      background: linear-gradient(180deg, #b611fd, #00a3ee);
+      background-clip: text; 
+      color: transparent; 
+}
+.logo{
+    height:60px;
+    width: 60px;
+    margin-right: 15px;
+}
+.intro{
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:#fff;;
+}
+.intro h1{
+    margin-bottom: 12px;
+    padding: 10px;
+    font-size:50px;
+}
+
+.intro .highlight mark{
+     background: linear-gradient(90deg,#e4ffff,#89e3fe);
+    color:#4930bb;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-weight: bold;
+    font-size: 48px;
+    border: none;
+    box-shadow: 20px 20px 30px rgba(80, 154, 181, 0.4);
+}
+.intro p{
+    font-size: 15px;
+    padding:5px;
+}
+.intro .btns {
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+}
+.intro .btns .start-btn{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: linear-gradient(90deg,#7b61ff,#9f5cff);
+    color:white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+.intro .btns .prog-btn{
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background: white;
+    color:#d551f3;
+    text-decoration: none;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.intro .btns .prog-btn:hover{
+    background-color: rgb(213, 148, 213);
+    color:white;
+}
+.intro .btns .start-btn:hover{
+    background:linear-gradient(90deg,#6a4ee5,#8d4ae2);
+
+}
+.features{
+    padding:20px;
+    width: 100%;
+    background-color: #fff;
+}
+.feature-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:20px;
+    margin-bottom: 30px;
+}
+.feature{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    gap:20px;
+}
+.card{
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 8px 15px rgba(0,0,0,0.3);
+}
+.card p{
+    font-size: 14px;
+}
+.icon{
+    font-size:30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.purple { 
+    color: purple;
+ }
+.blue   { 
+    color: royalblue; 
+}
+.green  {
+     color: green;
+}
+.footer{
+    background-color:#222;
+    color:white;
+    text-align: center;
+    padding:15px 0;
+    width: 100%;
+    
+}
+/* Position container top right */
+#translate-container {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+/* Hide the default Google dropdown until button is clicked */
+#google_translate_element {
+  display: none;
+  margin-top: 8px;
+}
+
+/* Style for your translate button */
+#translate-btn {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.2s ease-in-out;
+}
+
+#translate-btn:hover {
+  background: #388E3C;
+}
+/* Existing styles from your original style.css go here */
+/* + notify + user-info styles below */
+
+.top-right {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.notify-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  position: relative;
+  color: #333;
+}
+
+.notify-btn .badge {
+  position: absolute;
+  top: -5px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  left: 50px;
+  top: 35px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 250px;
+  max-height: 300px;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.dropdown p {
+  padding: 10px;
+  margin: 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.dropdown p:last-child {
+  border-bottom: none;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+}
+
+.user-info i {
+  margin-right: 6px;
+  font-size: 18px;
+}
